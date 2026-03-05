@@ -1,4 +1,119 @@
-{
-"secondaryBrandColor":"#ffb300",
-"primaryBrandColor":"#000000",
-} 
+[
+  {
+    "item": "home",
+    "schoolname": "Western Michigan University",
+    "abbreviation": "WMU",
+    "genericProgramName": "The Global Career Accelerator",
+    "secondaryBrandColor": null,
+    "primaryBrandColor": null,
+    "buttonColor": "#532e1f",
+    "buttonTextColor": "#ffffff",
+    "logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-dynamic-email/wmu.png",
+    "cobranded_logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-cobrand-gca-dynamic-email/wmu.png",
+    "partner_id": "0014T00000Xz2biQAB",
+    "programName": "WMU Global Career Accelerator",
+    "termsandConditionsPolicy": "https://wmich.edu/accounts-receivable/students/financialresponsibilityagreement",
+    "registrationMessage": "Registration is now open.",
+    "credits": "6 WMU credits",
+    "startDate": "May 11",
+    "endDate": "August 21"
+  },
+  {
+    "item": "about",
+    "schoolname": "Western Michigan University",
+    "genericProgramName": "The Global Career Accelerator",
+    "schoolFullAddress": "Western Michigan University\r\nKalamazoo MI 49008-5200",
+    "abbreviation": "WMU",
+    "phone": "(269) 386-6163",
+    "credits": "6 WMU credits",
+    "programFee": "+ 2,000",
+    "seasonYear": "Summer 2026",
+    "term": "Summer",
+    "season": "Summer",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "explore-tracks",
+    "credits": "6 WMU credits",
+    "abbreviation": "WMU",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "digital-marketing",
+    "schoolname": "Western Michigan University",
+    "trackTitle": "Digital Marketing Track",
+    "credits": "6 WMU credits",
+    "abbreviation": "WMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "CS4120: Podium (Spring • CRN: 14827) / CS4120: International Collab (Spring • CRN: 14836)",
+    "courseCode2": "CS4120: Podium (Summer • CRN: 21720) / CS4120: International Collab (Summer • CRN: 21721)",
+    "seasonYear": "Summer 2026",
+    "startDate": "May 11",
+    "endDate": "August 21"
+  },
+  {
+    "item": "coding-for-web",
+    "schoolname": "Western Michigan University",
+    "trackTitle": "Web Development for Everyone Track",
+    "credits": "6 WMU credits",
+    "abbreviation": "WMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "CS4120: Podium (Spring • CRN: 14827) / CS4120: International Collab (Spring • CRN: 14836)",
+    "courseCode2": "CS4120: Podium (Summer • CRN: 21720) / CS4120: International Collab (Summer • CRN: 21721)",
+    "seasonYear": "Summer 2026",
+    "startDate": "May 11",
+    "endDate": "August 21"
+  },
+  {
+    "item": "data-analytics",
+    "schoolname": "Western Michigan University",
+    "trackTitle": "Data Analytics Track",
+    "credits": "6 WMU credits",
+    "abbreviation": "WMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "CS4120: Podium (Spring • CRN: 14827) / CS4120: International Collab (Spring • CRN: 14836)",
+    "courseCode2": "CS4120: Podium (Summer • CRN: 21720) / CS4120: International Collab (Summer • CRN: 21721)",
+    "seasonYear": "Summer 2026",
+    "startDate": "May 11",
+    "endDate": "August 21"
+  },
+  {
+    "item": "coding-for-data",
+    "schoolname": "Western Michigan University",
+    "trackTitle": "Coding for Data Track",
+    "credits": "6 WMU credits",
+    "abbreviation": "WMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "CS4120: Podium (Spring • CRN: 14827) / CS4120: International Collab (Spring • CRN: 14836)",
+    "courseCode2": "CS4120: Podium (Summer • CRN: 21720) / CS4120: International Collab (Summer • CRN: 21721)",
+    "seasonYear": "Summer 2026",
+    "startDate": "May 11",
+    "endDate": "August 21"
+  },
+  {
+    "item": "career-rotation",
+    "schoolname": "Western Michigan University",
+    "trackTitle": "Career Rotation Track",
+    "credits": "6 WMU credits",
+    "abbreviation": "WMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "CS4120: Podium (Spring • CRN: 14827) / CS4120: International Collab (Spring • CRN: 14836)",
+    "courseCode2": "CS4120: Podium (Summer • CRN: 21720) / CS4120: International Collab (Summer • CRN: 21721)",
+    "seasonYear": "Summer 2026",
+    "startDate": "May 11",
+    "endDate": "August 21"
+  },
+  {
+    "item": "reserve-a-seat",
+    "programName": "WMU Global Career Accelerator",
+    "registrationMessage": "Registration is now open.",
+    "phone": "(269) 386-6163",
+    "abbreviation": "WMU"
+  },
+  {
+    "item": "begin",
+    "credits": "6 WMU credits",
+    "abbreviation": "WMU",
+    "phone": "(269) 386-6163"
+  }
+]
